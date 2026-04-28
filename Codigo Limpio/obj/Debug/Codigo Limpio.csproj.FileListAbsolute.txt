@@ -1,0 +1,7 @@
+C:\Users\jason\OneDrive\Escritorio\Programacion 1\Codigo Limpio\Codigo Limpio\bin\Debug\Codigo Limpio.exe.config
+C:\Users\jason\OneDrive\Escritorio\Programacion 1\Codigo Limpio\Codigo Limpio\bin\Debug\Codigo Limpio.exe
+C:\Users\jason\OneDrive\Escritorio\Programacion 1\Codigo Limpio\Codigo Limpio\bin\Debug\Codigo Limpio.pdb
+C:\Users\jason\OneDrive\Escritorio\Programacion 1\Codigo Limpio\Codigo Limpio\obj\Debug\Codigo Limpio.csproj.AssemblyReference.cache
+C:\Users\jason\OneDrive\Escritorio\Programacion 1\Codigo Limpio\Codigo Limpio\obj\Debug\Codigo Limpio.csproj.CoreCompileInputs.cache
+C:\Users\jason\OneDrive\Escritorio\Programacion 1\Codigo Limpio\Codigo Limpio\obj\Debug\Codigo Limpio.exe
+C:\Users\jason\OneDrive\Escritorio\Programacion 1\Codigo Limpio\Codigo Limpio\obj\Debug\Codigo Limpio.pdb
